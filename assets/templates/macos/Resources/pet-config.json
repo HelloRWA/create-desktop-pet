@@ -1,0 +1,44 @@
+{
+  "displayName": "My Desktop Pet",
+  "platform": "macos",
+  "bundleIdentifier": "com.example.my-desktop-pet",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "minimumMacOS": "13.0",
+  "menuIcon": "✨",
+  "characterFile": "character.svg",
+  "startupPhrase": "我来桌面玩啦！",
+  "phrases": [
+    "被你发现啦！",
+    "抓不到我～",
+    "今天也要开心呀～"
+  ],
+  "window": {
+    "width": 280,
+    "height": 520
+  },
+  "defaultSize": "normal",
+  "defaultMischiefLevel": "playful",
+  "enabledScripts": [
+    "edgePeek",
+    "mouseHunt",
+    "construction",
+    "iconHeist",
+    "snackSpill",
+    "windowSit",
+    "windowHide",
+    "screenSmudge",
+    "nap",
+    "boss"
+  ],
+  "actions": [
+    {
+      "id": "idle",
+      "title": "待机",
+      "role": "idle",
+      "frameDuration": 0.18,
+      "loops": true,
+      "showInMenu": true
+    }
+  ]
+}

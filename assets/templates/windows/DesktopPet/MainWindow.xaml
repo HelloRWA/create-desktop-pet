@@ -1,0 +1,56 @@
+<Window x:Class="DesktopPet.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize">
+  <Grid Background="Transparent">
+    <Image x:Name="SpriteImage"
+           Stretch="Uniform"
+           VerticalAlignment="Bottom"
+           Margin="4,46,4,0"
+           RenderTransformOrigin="0.5,0.5">
+      <Image.RenderTransform>
+        <TransformGroup>
+          <ScaleTransform x:Name="FacingTransform" ScaleX="1" ScaleY="1"/>
+          <TranslateTransform x:Name="MotionTransform"/>
+        </TransformGroup>
+      </Image.RenderTransform>
+    </Image>
+
+    <Border x:Name="SpeechBubble"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Top"
+            Margin="12,4,12,0"
+            Padding="14,8"
+            MaxWidth="260"
+            CornerRadius="16"
+            Background="#F2FFFFFF"
+            BorderBrush="#22000000"
+            BorderThickness="1"
+            Visibility="Collapsed">
+      <TextBlock x:Name="SpeechText"
+                 TextAlignment="Center"
+                 TextWrapping="Wrap"
+                 FontWeight="SemiBold"
+                 Foreground="#FF202027"/>
+    </Border>
+
+    <Border x:Name="EffectBadge"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Bottom"
+            Margin="8"
+            Padding="12,6"
+            CornerRadius="12"
+            Background="#DDFFB020"
+            Visibility="Collapsed">
+      <TextBlock x:Name="EffectText"
+                 FontSize="18"
+                 FontWeight="Bold"
+                 Foreground="#FF202027"/>
+    </Border>
+  </Grid>
+</Window>

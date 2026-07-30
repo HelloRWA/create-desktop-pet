@@ -1,0 +1,4 @@
+interface:
+  display_name: "生成跨平台桌面小捣蛋"
+  short_description: "用自有角色图片生成原生 macOS 与 Windows 桌面宠物"
+  default_prompt: "使用 $create-desktop-pet，把我的角色图片做成支持 macOS 或 Windows 的可配置桌面宠物。"
